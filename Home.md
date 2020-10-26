@@ -1,1 +1,1 @@
-Welcome to the DDNRST-ERSN wiki!
+Welcome to the DDNRS-ERSN wiki!
